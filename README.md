@@ -1,27 +1,27 @@
-# 🤖 Auto-Mate — Chatbot with RAG
+# Auto-Mate — Chatbot with RAG
 
 Auto-Mate is an intelligent Streamlit-based chatbot that transforms natural language queries into actionable SQL commands.  
 It connects to a MySQL database, executes generated queries, provides insights, and forecasts business metrics like revenue trends — all using Retrieval-Augmented Generation (RAG) and Llama 3.
 
 ---
 
-## 🚀 Features
+## Features
 
-- 🧠 **Natural Language to SQL** — Converts user questions into MySQL queries automatically.
-- 🗃️ **MySQL Integration** — Executes generated SQL queries on your connected database.
-- 📊 **Forecasting** — Uses Linear Regression to predict future trends (e.g., revenue).
-- 🪄 **LLM Integration** — Powered by [Llama 3](https://ollama.com/library/llama3) via Ollama for intelligent query understanding.
-- 🧾 **Query Logging** — Every user query is stored in a MySQL table (`user_queries`) for analysis.
-- 💬 **General Chat Support** — Handles non-database queries using Llama.
-- 🖼️ **Interactive UI** — Built with Streamlit for a simple and elegant interface.
+-  **Natural Language to SQL** — Converts user questions into MySQL queries automatically.
+- **MySQL Integration** — Executes generated SQL queries on your connected database.
+- **Forecasting** — Uses Linear Regression to predict future trends (e.g., revenue).
+- **LLM Integration** — Powered by [Llama 3](https://ollama.com/library/llama3) via Ollama for intelligent query understanding.
+- **Query Logging** — Every user query is stored in a MySQL table (`user_queries`) for analysis.
+- **General Chat Support** — Handles non-database queries using Llama.
+- **Interactive UI** — Built with Streamlit for a simple and elegant interface.
 
 ---
 
-## 🧩 Project Structure
+## Project Structure
 
 ```
 
-📁 chatbot_with_rag/
+chatbot_with_rag/
 │
 ├── app.py                # Main Streamlit app
 ├── functions.py          # Core logic (SQL generation, classification, LLM calls)
@@ -35,15 +35,15 @@ It connects to a MySQL database, executes generated queries, provides insights, 
 
 ---
 
-## ⚙️ Setup Instructions
+## Setup Instructions
 
-### 1️⃣ Clone the Repository
+### Clone the Repository
 ```bash
 git clone https://github.com/Aharamsahithi13/chatbot_with_rag.git
 cd chatbot_with_rag
 ````
 
-### 2️⃣ Create and Activate a Virtual Environment
+###  Create and Activate a Virtual Environment
 
 ```bash
 python -m venv venv
@@ -51,13 +51,13 @@ source venv/bin/activate        # For Linux/Mac
 venv\Scripts\activate           # For Windows
 ```
 
-### 3️⃣ Install Dependencies
+### Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4️⃣ Configure Database
+###  Configure Database
 
 In your **`configure.py`**, provide your MySQL credentials:
 
@@ -70,7 +70,7 @@ MYSQL_DATABASE = "your_database"
 
 ---
 
-## 🗄️ Create Required Table
+## Create Required Table
 
 Before running, create this table to store user queries:
 
@@ -84,7 +84,7 @@ CREATE TABLE user_queries (
 
 ---
 
-## 🧠 Run the App
+## Run the App
 
 Start the Streamlit app:
 
